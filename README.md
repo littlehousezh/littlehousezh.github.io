@@ -10,7 +10,7 @@ Edit the appropriate JSON file in `data/`:
 | --- | --- |
 | `profile.json` | Biography, affiliation, portrait, email, CV, social links, education |
 | `news.json` | Year groups and news items, newest first |
-| `publications.json` | Every publication’s title, venue, year, Link and PDF URLs |
+| `publications.json` | Every publication’s title, ordered author list, venue, year, Link and PDF URLs |
 | `awards.json` | Awards, years, and institutions |
 | `service.json` | Venues, roles, and service details |
 | `teaching.json` | Courses, roles, institutions, and terms |
@@ -26,7 +26,7 @@ Commit both your data changes and the regenerated `index.html`. A Python 3 stand
 
 News and biography text support `**bold**`, `*italic*`, and `[label](https://example.com)` links. Raw HTML is escaped. Preserve the requested order within each news year; the build sorts year groups in descending order. News displays in a keyboard-focusable container with a maximum height of 440px on desktop and 400px on phones. A fresh page starts at the top with 2026.
 
-For a new publication, add an object with a unique `id`, `title`, `venue`, and numeric `year`. Set `link` or `pdf` to `null` if unavailable: no empty button is shown. Only Link and PDF actions are rendered. Put local PDFs in `attaches/` and use root-relative paths, e.g. `/attaches/pub14.pdf`. Do not replace working old paths when adding new papers. `missing_pdf_path` and `pdf_source` are maintenance notes only and are not displayed.
+For a new publication, add an object with a unique `id`, `title`, an `authors` array of full names in publication order, `venue`, and numeric `year`. The generator automatically bolds the author matching `profile.json`’s `name` (Zihan Fang). Author names are plain text and HTML-escaped. Set `link` or `pdf` to `null` if unavailable: no empty button is shown. Only Link and PDF actions are rendered. Put local PDFs in `attaches/` and use root-relative paths, e.g. `/attaches/pub14.pdf`. Do not replace working old paths when adding new papers. `missing_pdf_path` and `pdf_source` are maintenance notes only and are not displayed.
 
 To update the CV, replace `attaches/CV.pdf`. To adjust appearance, edit `css/index.css`; to change structure, edit `templates/index.html`, then rebuild. Theme preferences are saved locally in the visitor’s browser; the initial theme follows their system preference. Reduced-motion settings disable animated scrolling.
 

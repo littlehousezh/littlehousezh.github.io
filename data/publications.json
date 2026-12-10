@@ -5,7 +5,14 @@
     "venue": "ICSE",
     "year": 2027,
     "link": null,
-    "pdf": "/attaches/pub13.pdf"
+    "pdf": "/attaches/pub13.pdf",
+    "authors": [
+      "Yueke Zhang",
+      "Zihan Fang",
+      "Yuxin Hu",
+      "Kevin Leach",
+      "Yu Huang"
+    ]
   },
   {
     "id": "pub11",
@@ -15,7 +22,15 @@
     "link": "https://doi.org/10.1145/3832783.3834414",
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3832783.3834414",
     "missing_pdf_path": "/attaches/pub11.pdf",
-    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en"
+    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en",
+    "authors": [
+      "Zihan Fang",
+      "Janice Chung",
+      "Ruijia Chen",
+      "Marcia Barnes",
+      "Yuhang Zhao",
+      "Yu Huang"
+    ]
   },
   {
     "id": "pub10",
@@ -25,7 +40,18 @@
     "link": "https://dl.acm.org/doi/abs/10.1145/3832783.3834377",
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3832783.3834377",
     "missing_pdf_path": "/attaches/pub10.pdf",
-    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en"
+    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en",
+    "authors": [
+      "Ningzhi Tang",
+      "Chaoran Chen",
+      "Zihan Fang",
+      "Gelei Xu",
+      "Maria Dhakal",
+      "Yiyu Shi",
+      "Collin McMillan",
+      "Yu Huang",
+      "Toby Jia-Jun Li"
+    ]
   },
   {
     "id": "pub9",
@@ -35,7 +61,13 @@
     "link": "https://doi.org/10.1145/3815582",
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3815582",
     "missing_pdf_path": "/attaches/pub9.pdf",
-    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en"
+    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en",
+    "authors": [
+      "Zihan Fang",
+      "Weizhe Jiao",
+      "Robert Tairas",
+      "Yu Huang"
+    ]
   },
   {
     "id": "pub12",
@@ -45,7 +77,12 @@
     "link": "https://doi.org/10.1145/3803437.3806703",
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3803437.3806703",
     "missing_pdf_path": "/attaches/pub12.pdf",
-    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en"
+    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en",
+    "authors": [
+      "Yueke Zhang",
+      "Zihan Fang",
+      "Kevin Leach"
+    ]
   },
   {
     "id": "pub8",
@@ -55,7 +92,16 @@
     "link": "https://doi.org/10.1145/3808150",
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3808150",
     "missing_pdf_path": "/attaches/pub8.pdf",
-    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en"
+    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en",
+    "authors": [
+      "Yueke Zhang",
+      "Yifan Zhang",
+      "Zihan Fang",
+      "Greg Trafton",
+      "Daniel Levin",
+      "Kevin Leach",
+      "Yu Huang"
+    ]
   },
   {
     "id": "pub7",
@@ -64,7 +110,13 @@
     "year": 2026,
     "link": "https://conf.researchr.org/details/ease-2026/ease-2026-research-papers/25/Locating-Software-Vulnerabilities-With-Static-Analyzers-How-Far-Are-We-",
     "pdf": null,
-    "missing_pdf_path": "/attaches/pub7.pdf"
+    "missing_pdf_path": "/attaches/pub7.pdf",
+    "authors": [
+      "Yueke Zhang",
+      "Zihan Fang",
+      "Kevin Leach",
+      "Yu Huang"
+    ]
   },
   {
     "id": "pub6",
@@ -74,7 +126,15 @@
     "link": "https://doi.org/10.1109/TSE.2026.3651615",
     "pdf": "https://ieeexplore.ieee.org/iel8/32/11440029/11329486.pdf",
     "missing_pdf_path": "/attaches/pub6.pdf",
-    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en"
+    "pdf_source": "Google Scholar profile: https://scholar.google.com/citations?user=s82MO1wAAAAJ&hl=en",
+    "authors": [
+      "Zihan Fang",
+      "Robert Wallace",
+      "Zachary Karas",
+      "Toby Jia-Jun Li",
+      "Collin McMillan",
+      "Yu Huang"
+    ]
   },
   {
     "id": "pub5",
@@ -82,7 +142,14 @@
     "venue": "CSCW",
     "year": 2026,
     "link": "https://doi.org/10.1145/3788046",
-    "pdf": "/attaches/pub5.pdf"
+    "pdf": "/attaches/pub5.pdf",
+    "authors": [
+      "Zihan Fang",
+      "Yueke Zhang",
+      "Thomas Zimmermann",
+      "Denae Ford",
+      "Yu Huang"
+    ]
   },
   {
     "id": "pub4",
@@ -90,7 +157,15 @@
     "venue": "ASE · NIER",
     "year": 2025,
     "link": null,
-    "pdf": "/attaches/pub4.pdf"
+    "pdf": "/attaches/pub4.pdf",
+    "authors": [
+      "Yueke Zhang",
+      "Zihan Fang",
+      "Greg Trafton",
+      "Daniel Levin",
+      "Kevin Leach",
+      "Yu Huang"
+    ]
   },
   {
     "id": "pub3",
@@ -98,7 +173,14 @@
     "venue": "FSE · SEET",
     "year": 2025,
     "link": "https://doi.org/10.1145/3696630.3727244",
-    "pdf": "/attaches/pub3.pdf"
+    "pdf": "/attaches/pub3.pdf",
+    "authors": [
+      "Zihan Fang",
+      "Jiliang Li",
+      "Anda Liang",
+      "Gina R. Bai",
+      "Yu Huang"
+    ]
   },
   {
     "id": "pub2",
@@ -106,7 +188,11 @@
     "venue": "CSCW",
     "year": 2024,
     "link": "https://doi.org/10.1145/3686990",
-    "pdf": "/attaches/pub2.pdf"
+    "pdf": "/attaches/pub2.pdf",
+    "authors": [
+      "Zihan Fang",
+      "Yu Huang"
+    ]
   },
   {
     "id": "pub1",
@@ -115,6 +201,15 @@
     "year": 2023,
     "link": "https://doi.org/10.1145/3611643.3616250",
     "pdf": "/attaches/pub1.pdf",
-    "award": "ACM SIGSOFT Distinguished Paper Award"
+    "award": "ACM SIGSOFT Distinguished Paper Award",
+    "authors": [
+      "Zihan Fang",
+      "Madeline Endres",
+      "Thomas Zimmermann",
+      "Denae Ford",
+      "Westley Weimer",
+      "Kevin Leach",
+      "Yu Huang"
+    ]
   }
 ]

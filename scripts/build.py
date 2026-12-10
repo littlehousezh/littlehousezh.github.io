@@ -32,9 +32,10 @@ def render():
     for year, papers in groupby(pubs, key=lambda x: x['year']):
         rows = []
         for p in papers:
+            authors = ', '.join(f'<strong>{e(name)}</strong>' if name == profile['name'] else e(name) for name in p['authors'])
             actions = ''.join(link(label, p[key], 'paper-link', p['title']) for key, label in [('link','Link'),('pdf','PDF')] if p.get(key))
             award = f'<p class="paper-award">{e(p["award"])}</p>' if p.get('award') else ''
-            rows.append(f'<li class="publication" id="{e(p["id"])}"><div class="venue-badge">{e(p["venue"])}</div><div class="paper-content"><h4>{e(p["title"])}</h4><p class="paper-venue">{e(p["venue"])} · {year}</p>{award}<div class="paper-actions">{actions}</div></div></li>')
+            rows.append(f'<li class="publication" id="{e(p["id"])}"><div class="venue-badge">{e(p["venue"])}</div><div class="paper-content"><h4>{e(p["title"])}</h4><p class="paper-authors">{authors}</p><p class="paper-venue">{e(p["venue"])} · {year}</p>{award}<div class="paper-actions">{actions}</div></div></li>')
         publication_html.append(f'<div class="publication-year"><h3>{year}</h3><ol>{"".join(rows)}</ol></div>')
     news = []
     for group in sorted(read('news'), key=lambda x:-x['year']):

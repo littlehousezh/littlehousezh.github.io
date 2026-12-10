@@ -1,5 +1,13 @@
 # Source notes — 27 October 2026
 
+## Author lists and invited talk — December 10, 2026
+
+All 13 ordered author lists come from the current repository's `attaches/CV.pdf` (publication entries 1–13 on its first page). The author lists for pub1–pub5 also match the corresponding local paper PDFs. The local pub13 PDF is anonymized; its five-author list, including Yuxin Hu, comes from the current CV rather than the older CV indexed by search engines.
+
+Additional corroboration: [ASE 2026 dyslexia paper](https://conf.researchr.org/details/ase-2026/ase-2026-research-track/84/Toward-Inclusive-Programming-Support-for-Novice-Programmers-with-Dyslexia-Insights-f), [Programming by Chat replication package](https://github.com/ND-SaNDwichLAB/empirical-conversational-programming), [ScanCoder conference record](https://conf.researchr.org/details/fse-2026/fse-2026-research-papers/85/ScanCoder-Leveraging-Human-Attention-Patterns-to-Enhance-LLMs-for-Code), [EASE 2026 static-analyzer paper](https://conf.researchr.org/details/ease-2026/ease-2026-research-papers/25/Locating-Software-Vulnerabilities-With-Static-Analyzers-How-Far-Are-We-), and [Robert Tairas's CV](https://robert-tairas.github.io/tairas-cv.pdf).
+
+The user supplied the invited-talk topic and confirmed UMass Amherst as the host. The announcement is placed under the current year, 2026, without a month because no talk date was supplied.
+
 The redesign starts from commit `f8478eb` of https://github.com/littlehousezh/littlehousezh.github.io.
 
 ## Preserved material

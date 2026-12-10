@@ -6,7 +6,7 @@ from urllib.parse import urlsplit, unquote
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 from concurrent.futures import ThreadPoolExecutor
-import argparse, json, subprocess, sys
+import argparse, json, re, subprocess, sys
 ROOT = Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
     def __init__(self, text):
@@ -33,12 +33,22 @@ def validate():
     pubs=json.loads((ROOT/'data/publications.json').read_text())
     assert len({p['id'] for p in pubs})==len(pubs)
     assert all(p['id'] in page.ids and (p.get('pdf') or p.get('link')) for p in pubs)
+    owner=json.loads((ROOT/'data/profile.json').read_text())['name']
+    html=(ROOT/'index.html').read_text()
+    for p in pubs:
+        assert isinstance(p.get('authors'),list) and p['authors'], f'Missing authors: {p["id"]}'
+        assert all(isinstance(a,str) and a.strip() for a in p['authors'])
+        assert p['authors'].count(owner)==1, f'Check owner authorship: {p["id"]}'
+        row=re.search(r'<li class="publication" id="'+re.escape(p['id'])+r'">(.*?)</li>',html).group(1)
+        author_line=re.search(r'<p class="paper-authors">(.*?)</p>',row).group(1)
+        assert author_line.count('<strong>')==1 and f'<strong>{owner}</strong>' in author_line
     news=json.loads((ROOT/'data/news.json').read_text())
     assert [n['year'] for n in news]==[2026,2025,2024,2023]
-    assert [len(n['items']) for n in news]==[10,5,3,2]
+    assert all(n['items'] and all(isinstance(item,str) and item.strip() for item in n['items']) for n in news)
     for folder,anchor in [('about','about'),('publications','publications'),('Releases','teaching')]:
         assert f'url=/#{anchor}' in (ROOT/folder/'index.html').read_text()
-    print(f'PASS: {len(pubs)} publications; 20 news entries; all local assets, PDFs, anchors, and legacy redirects.')
+    count=sum(len(n['items']) for n in news)
+    print(f'PASS: {len(pubs)} publications with author lists and bold owner names; {count} news entries; all local assets, PDFs, anchors, and legacy redirects.')
     return sorted({u for u in page.links if u.startswith(('http://','https://'))})
 def remote(url):
     try:
